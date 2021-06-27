@@ -11,3 +11,5 @@ Supports:
 1. Supports full text searching of notes, titles and keywords (tags) 
 1. Compiles and runs code snippets and displays output in a separate scrollable window
 1. Allows entries to be put in **contexts** and **folders** as well as tagged with keywords
+1. Links in entry notes can be activated via the keyboard
+1. Spell checking is available
